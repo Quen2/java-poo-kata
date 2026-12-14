@@ -12,6 +12,14 @@ public class Employee {
         this.baseSalary = baseSalary;
     }
 
+    public String getName() {
+        return name;
+    }
+
+    public double getBaseSalary() {
+        return baseSalary;
+    }
+
     public double calculateSalary() {
         return baseSalary;
     }

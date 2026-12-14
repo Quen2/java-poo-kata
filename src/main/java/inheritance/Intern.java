@@ -3,22 +3,19 @@ package inheritance;
 import lombok.Getter;
 
 @Getter
-public class Intern {
-    private String name;
-    private double baseSalary;
+public class Intern extends Employee {
     private int monthsInterned;
 
     public Intern(String name, double baseSalary, int monthsInterned) {
-        this.name = name;
-        this.baseSalary = baseSalary;
+        super(name, baseSalary);
         this.monthsInterned = monthsInterned;
     }
 
     public double calculateSalary() {
-        return baseSalary * 0.5;
+        return this.getBaseSalary() * 0.5;
     }
 
     public String getDetails() {
-        return name + " (Intern) - Salary: " + calculateSalary() + ", Months: " + monthsInterned;
+        return this.getName() + " (Intern) - Salary: " + calculateSalary() + ", Months: " + monthsInterned;
     }
 }
